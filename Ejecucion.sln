@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExamenFinal_FoodUPNBBB", "ExamenFinal_FoodUPNBBB\ExamenFinal_FoodUPNBBB.csproj", "{C37A44A0-4DEB-483D-BAAB-BEDE6C894681}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Clases", "Clases\Clases.csproj", "{3E3BAB6D-8C5E-4A3D-8F8D-D298E27ABE68}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C37A44A0-4DEB-483D-BAAB-BEDE6C894681}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C37A44A0-4DEB-483D-BAAB-BEDE6C894681}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C37A44A0-4DEB-483D-BAAB-BEDE6C894681}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C37A44A0-4DEB-483D-BAAB-BEDE6C894681}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3E3BAB6D-8C5E-4A3D-8F8D-D298E27ABE68}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E3BAB6D-8C5E-4A3D-8F8D-D298E27ABE68}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E3BAB6D-8C5E-4A3D-8F8D-D298E27ABE68}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E3BAB6D-8C5E-4A3D-8F8D-D298E27ABE68}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8D84CC1E-732A-47F8-8DBA-30C59E938B3B}
+	EndGlobalSection
+EndGlobal

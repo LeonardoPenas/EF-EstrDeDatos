@@ -1,0 +1,6 @@
+D:\1.ING DE SISTEMAS\Proyectos para visual studio - Cuarto Ciclo\UG_\Ejecucion\Clases\bin\Debug\Clases.dll
+D:\1.ING DE SISTEMAS\Proyectos para visual studio - Cuarto Ciclo\UG_\Ejecucion\Clases\bin\Debug\Clases.pdb
+D:\1.ING DE SISTEMAS\Proyectos para visual studio - Cuarto Ciclo\UG_\Ejecucion\Clases\obj\Debug\Clases.csproj.AssemblyReference.cache
+D:\1.ING DE SISTEMAS\Proyectos para visual studio - Cuarto Ciclo\UG_\Ejecucion\Clases\obj\Debug\Clases.csproj.CoreCompileInputs.cache
+D:\1.ING DE SISTEMAS\Proyectos para visual studio - Cuarto Ciclo\UG_\Ejecucion\Clases\obj\Debug\Clases.dll
+D:\1.ING DE SISTEMAS\Proyectos para visual studio - Cuarto Ciclo\UG_\Ejecucion\Clases\obj\Debug\Clases.pdb
