@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Data;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -11,30 +12,48 @@ namespace Clases
         ListaSimple l_vertices = new ListaSimple();
         int[,] ma;
 
+        string[] Lugares;
+        string[] Sabor;
 
-        string[] Lugares = { "UPN- UNIVERSIDAD", "Chifa-Top One ", "Benji's Broster", "Sekai", "Mama Doricha", "La Casita Norteña", "Al fondo hay frito" };
-        string[] Sabor = { " ", "Dulce", " Salado", " Agridulce", "Dulce", "Agridulce", "Salado", "Acido" };
-
-        public Grafo(int cant)
+        public Grafo(int cant, int opcion)
         {
+            if (opcion == 1)
+            {
+                // Restaurantes Salados
+                Lugares = new string[] { "UPN - UNIVERSIDAD", "Top One", "Benji's Broster", "Sekai", "Mama Doricha", "La Casita Norteña", "Al Fondo Hay Frito" };
+                Sabor = new string[] { "", "Chifa", "Broster", "Japonesa", "Alitas", "Cevicheria", "Criolla" };
+            }
+            else if (opcion == 2)
+            {
+                // Restaurantes Dulces
+                Lugares = new string[] { "UPN - UNIVERSIDAD", "Starbucks", "Dunkin", "Bubble Tea", "Yogurtland", "Pastelería Dulce", "Cremoladas" };
+                Sabor = new string[] { "", "Café", "Donas", "Té", "Yogurt", "Postres", "Helados" };
+            }
+
+            else
+            {
+                // Si por error llega otro número, carga Salados
+                Lugares = new string[] { "UPN - UNIVERSIDAD", "Chifa Top One", "Benji's Broster", "Sekai", "Mama Doricha", "La Casita Norteña", "Al Fondo Hay Frito" };
+
+                Sabor = new string[] { "", "Chifa", "Broaster", "Japonesa", "Criolla", "Norteña", "Criolla" };
+            }
+         
             Random r = new Random();
             for (int i = 0; i < cant; i++)
             {
                 Restaurante c = new Restaurante();
+
                 c.Lugar = Lugares[i];
                 c.sabor = Sabor[i];
-                c.precio = r.Next(10, 25);
+
                 if (i == 0)
-                {
                     c.precio = 0;
-                }
                 else
-                {
                     c.precio = r.Next(10, 25);
-                }
 
                 l_vertices.Insertar(c);
             }
+
             ma = new int[cant, cant];
         }
 

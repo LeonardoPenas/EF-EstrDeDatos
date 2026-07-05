@@ -9,3 +9,14 @@ D:\1.ING DE SISTEMAS\Proyectos para visual studio - Cuarto Ciclo\UG_\Ejecucion\E
 D:\1.ING DE SISTEMAS\Proyectos para visual studio - Cuarto Ciclo\UG_\Ejecucion\ExamenFinal_FoodUPNBBB\bin\Debug\Clases.pdb
 D:\1.ING DE SISTEMAS\Proyectos para visual studio - Cuarto Ciclo\UG_\Ejecucion\ExamenFinal_FoodUPNBBB\obj\Debug\ExamenFinal_FoodUPNBBB.exe.config
 D:\1.ING DE SISTEMAS\Proyectos para visual studio - Cuarto Ciclo\UG_\Ejecucion\ExamenFinal_FoodUPNBBB\obj\Debug\ExamenFi.4D57EFEA.Up2Date
+C:\Users\leore\OneDrive\Desktop\EF-EstDeDat\ExamenFinal_FoodUPNBBB\bin\Debug\ExamenFinal_FoodUPNBBB.exe.config
+C:\Users\leore\OneDrive\Desktop\EF-EstDeDat\ExamenFinal_FoodUPNBBB\bin\Debug\ExamenFinal_FoodUPNBBB.exe
+C:\Users\leore\OneDrive\Desktop\EF-EstDeDat\ExamenFinal_FoodUPNBBB\bin\Debug\ExamenFinal_FoodUPNBBB.pdb
+C:\Users\leore\OneDrive\Desktop\EF-EstDeDat\ExamenFinal_FoodUPNBBB\bin\Debug\Clases.dll
+C:\Users\leore\OneDrive\Desktop\EF-EstDeDat\ExamenFinal_FoodUPNBBB\bin\Debug\Clases.pdb
+C:\Users\leore\OneDrive\Desktop\EF-EstDeDat\ExamenFinal_FoodUPNBBB\obj\Debug\ExamenFinal_FoodUPNBBB.csproj.AssemblyReference.cache
+C:\Users\leore\OneDrive\Desktop\EF-EstDeDat\ExamenFinal_FoodUPNBBB\obj\Debug\ExamenFinal_FoodUPNBBB.exe.config
+C:\Users\leore\OneDrive\Desktop\EF-EstDeDat\ExamenFinal_FoodUPNBBB\obj\Debug\ExamenFinal_FoodUPNBBB.csproj.CoreCompileInputs.cache
+C:\Users\leore\OneDrive\Desktop\EF-EstDeDat\ExamenFinal_FoodUPNBBB\obj\Debug\ExamenFi.4D57EFEA.Up2Date
+C:\Users\leore\OneDrive\Desktop\EF-EstDeDat\ExamenFinal_FoodUPNBBB\obj\Debug\ExamenFinal_FoodUPNBBB.exe
+C:\Users\leore\OneDrive\Desktop\EF-EstDeDat\ExamenFinal_FoodUPNBBB\obj\Debug\ExamenFinal_FoodUPNBBB.pdb

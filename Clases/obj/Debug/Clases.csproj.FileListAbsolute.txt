@@ -4,3 +4,9 @@ D:\1.ING DE SISTEMAS\Proyectos para visual studio - Cuarto Ciclo\UG_\Ejecucion\C
 D:\1.ING DE SISTEMAS\Proyectos para visual studio - Cuarto Ciclo\UG_\Ejecucion\Clases\obj\Debug\Clases.csproj.CoreCompileInputs.cache
 D:\1.ING DE SISTEMAS\Proyectos para visual studio - Cuarto Ciclo\UG_\Ejecucion\Clases\obj\Debug\Clases.dll
 D:\1.ING DE SISTEMAS\Proyectos para visual studio - Cuarto Ciclo\UG_\Ejecucion\Clases\obj\Debug\Clases.pdb
+C:\Users\leore\OneDrive\Desktop\EF-EstDeDat\Clases\bin\Debug\Clases.dll
+C:\Users\leore\OneDrive\Desktop\EF-EstDeDat\Clases\bin\Debug\Clases.pdb
+C:\Users\leore\OneDrive\Desktop\EF-EstDeDat\Clases\obj\Debug\Clases.csproj.AssemblyReference.cache
+C:\Users\leore\OneDrive\Desktop\EF-EstDeDat\Clases\obj\Debug\Clases.csproj.CoreCompileInputs.cache
+C:\Users\leore\OneDrive\Desktop\EF-EstDeDat\Clases\obj\Debug\Clases.dll
+C:\Users\leore\OneDrive\Desktop\EF-EstDeDat\Clases\obj\Debug\Clases.pdb
