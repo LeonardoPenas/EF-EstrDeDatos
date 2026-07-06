@@ -8,13 +8,13 @@ namespace Clases
 {
     public class Restaurante
     {
-        public string Lugar;
+        public string Restaurant;
         public string sabor;
         public float precio;
 
         public override string ToString()
         {
-            return $"{Lugar} \n(Categoria: {sabor}  --  {precio} S./)";
+            return $"{Restaurant} \n(Categoria: {sabor}  --  {precio} S./)";
         }
     }
 }

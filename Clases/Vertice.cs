@@ -9,10 +9,7 @@ namespace Clases
     public class Vertice
     {
         public Restaurante dato;
-        //lista simple
         public Vertice sig = null;
-
-        //grafo
         public ListaArista ls = new ListaArista();
     }
 }

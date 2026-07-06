@@ -12,30 +12,31 @@ namespace Clases
         ListaSimple l_vertices = new ListaSimple();
         int[,] ma;
 
-        string[] Lugares;
+        string[] Restaurantes;
         string[] Sabor;
+        
 
-        public Grafo(int cant, int opcion)
+        public Grafo(int cant, int opcion)//constructores referenciando las variables
         {
             if (opcion == 1)
             {
                 // Restaurantes Salados
-                Lugares = new string[] { "UPN - UNIVERSIDAD", "Top One", "Benji's Broster", "Sekai", "Mama Doricha", "La Casita Norteña", "Al Fondo Hay Frito" };
-                Sabor = new string[] { "", "Chifa", "Broster", "Japonesa", "Alitas", "Cevicheria", "Criolla" };
+                Restaurantes = new string[] { "Top One", "Benji's Broster", "Sekai", "Mama Doricha", "La Casita Norteña", "Al Fondo Hay Frito" };
+                Sabor = new string[] { "Chifa", "Broster", "Japonesa", "Alitas", "Cevicheria", "Criolla" };
             }
             else if (opcion == 2)
             {
                 // Restaurantes Dulces
-                Lugares = new string[] { "UPN - UNIVERSIDAD", "Starbucks", "Dunkin", "Bubble Tea", "Yogurtland", "Pastelería Dulce", "Cremoladas" };
-                Sabor = new string[] { "", "Café", "Donas", "Té", "Yogurt", "Postres", "Helados" };
+                Restaurantes = new string[] {  "Starbucks", "Dunkin donuts", "Bubble Tea", "Yogurtland", "Pastelería Dulce", "Cremoladas" };
+                Sabor = new string[] {  "Café", "Donas", "Té", "Yogurt", "Postres", "Helados" };
             }
 
             else
             {
                 // Si por error llega otro número, carga Salados
-                Lugares = new string[] { "UPN - UNIVERSIDAD", "Chifa Top One", "Benji's Broster", "Sekai", "Mama Doricha", "La Casita Norteña", "Al Fondo Hay Frito" };
+                Restaurantes = new string[] {  "Chifa Top One", "Benji's Broster", "Sekai", "Mama Doricha", "La Casita Norteña", "Al Fondo Hay Frito" };
 
-                Sabor = new string[] { "", "Chifa", "Broaster", "Japonesa", "Criolla", "Norteña", "Criolla" };
+                Sabor = new string[] {  "Chifa", "Broaster", "Japonesa", "Criolla", "Norteña", "Criolla" };
             }
          
             Random r = new Random();
@@ -43,21 +44,21 @@ namespace Clases
             {
                 Restaurante c = new Restaurante();
 
-                c.Lugar = Lugares[i];
+                c.Restaurant = Restaurantes[i];
                 c.sabor = Sabor[i];
 
                 if (i == 0)
                     c.precio = 0;
                 else
-                    c.precio = r.Next(10, 25);
+                    c.precio = r.Next(11, 25);
 
                 l_vertices.Insertar(c);
             }
 
-            ma = new int[cant, cant];
+            ma = new int[cant, cant];//reservando espacios de la matriz
         }
 
-        public Vertice GetInicio()
+        public Vertice GetInicio()//enseña el primer vertice de la lista de vertices
         {
             return l_vertices.primero;
         }
@@ -82,17 +83,7 @@ namespace Clases
                 }
             }
         }
-        public void MostrarMatriz()
-        {
-            for (int i = 0; i < ma.GetLength(0); i++)
-            {
-                for (int j = 0; j < ma.GetLength(1); j++)
-                {
-                    Console.Write(ma[i, j] + "\t");
-                }
-                Console.WriteLine();
-            }
-        }
+       
 
         public void CrearGrafo()
         {
@@ -114,6 +105,7 @@ namespace Clases
                 temp_i = temp_i.sig;
             }
         }
+      
 
         public void Recorrer(Vertice v, ref float total)
         {
@@ -124,7 +116,7 @@ namespace Clases
             Console.Write("Restaurante actual: \n" + v.dato + "\n");
             Console.ResetColor();
             Console.WriteLine("--------------------------------");
-            Console.WriteLine("Viajes disponibles: ");
+            Console.WriteLine("Lugares cercanos disponibles:: ");
             v.ls.Mostrar();
             Console.WriteLine("--------------------------------");
             Console.Write("Ingrese el numero de la lugar al que desea ir: ");
